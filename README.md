@@ -2,7 +2,7 @@
 
 A conversion-focused landing page template for high-value home services, built from real Google Ads optimization work for a custom home builder. The business shown (Cedarline Renovations) is fictional.
 
-**Live demo:** see the Vercel link in the About section of this repo.
+**Live demo:** https://google-ads-landing-pages-five.vercel.app/
 
 ## Why this page converts
 
