@@ -18,7 +18,7 @@
   .brand { font-weight:800; font-size:1.15rem; color:var(--green); letter-spacing:.01em; }
   .brand small { display:block; font-weight:500; font-size:.75rem; color:var(--muted); letter-spacing:.06em; text-transform:uppercase; }
   .tel { font-weight:700; color:var(--green); text-decoration:none; border:2px solid var(--green); padding:9px 16px; border-radius:8px; }
-  .hero { background:linear-gradient(rgba(20,40,31,.86),rgba(20,40,31,.86)), repeating-linear-gradient(45deg,#2b5a46 0 22px,#24503e 22px 44px); color:#fff; padding:64px 0 72px; }
+  .hero { background:linear-gradient(110deg,rgba(20,40,31,.94) 35%,rgba(20,40,31,.7)), url('https://images.pexels.com/photos/39494026/pexels-photo-39494026.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover; color:#fff; padding:64px 0 72px; }
   .hero .wrap { display:grid; grid-template-columns:1.15fr 1fr; gap:44px; align-items:start; }
   .eyebrow { display:inline-block; background:var(--gold); color:#1d2420; font-weight:700; font-size:.8rem; padding:5px 12px; border-radius:20px; letter-spacing:.04em; text-transform:uppercase; }
   .hero h1 { font-size:clamp(1.9rem,4.4vw,3rem); line-height:1.12; margin:16px 0; }
@@ -45,7 +45,7 @@
   .projects { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
   .pcard { border:1px solid var(--line); border-radius:14px; overflow:hidden; cursor:pointer; transition:transform .15s, box-shadow .15s; background:#fff; text-align:left; font:inherit; padding:0; }
   .pcard:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(0,0,0,.08); }
-  .pcard .img { height:130px; display:grid; place-items:center; font-size:2.4rem; }
+  .pcard .img { height:170px; background:#e5e7eb center/cover no-repeat; }
   .pcard .body { padding:18px; }
   .pcard h3 { color:var(--green); font-size:1.05rem; }
   .pcard p { color:var(--muted); font-size:.9rem; margin-top:4px; }
@@ -158,12 +158,12 @@
     <h2 class="t">Projects we specialise in</h2>
     <p class="sub">Tap a project to start your review with it already selected.</p>
     <div class="projects">
-      <button class="pcard" data-type="Major Home Renovation" type="button"><div class="img" style="background:#e7efe9">&#127969;</div><div class="body"><h3>Whole-Home Renovations</h3><p>Layouts, systems and finishes, done as one project.</p><span class="cta">Start review</span></div></button>
-      <button class="pcard" data-type="Home Addition" type="button"><div class="img" style="background:#f3ead9">&#10133;</div><div class="body"><h3>Home Additions</h3><p>More space without leaving the neighbourhood you love.</p><span class="cta">Start review</span></div></button>
-      <button class="pcard" data-type="Main Floor Renovation" type="button"><div class="img" style="background:#e9eef3">&#128719;</div><div class="body"><h3>Main Floor Renovations</h3><p>Open-concept living, kitchens and flow that works.</p><span class="cta">Start review</span></div></button>
-      <button class="pcard" data-type="Second Storey Addition" type="button"><div class="img" style="background:#efe7ef">&#127970;</div><div class="body"><h3>Second Storey Additions</h3><p>Double your living space on the same lot.</p><span class="cta">Start review</span></div></button>
-      <button class="pcard" data-type="Legal Suite" type="button"><div class="img" style="background:#e8f1f0">&#128273;</div><div class="body"><h3>Legal Suites</h3><p>Rental income or family space, built to code.</p><span class="cta">Start review</span></div></button>
-      <button class="pcard" data-type="Other Major Project" type="button"><div class="img" style="background:#f4eee4">&#128208;</div><div class="body"><h3>Something Else Big?</h3><p>If it's a major project, let's talk it through.</p><span class="cta">Start review</span></div></button>
+      <button class="pcard" data-type="Major Home Renovation" type="button"><div class="img" role="img" aria-label="Home interior stripped back during renovation" style="background-image:url('https://images.pexels.com/photos/4756489/pexels-photo-4756489.jpeg?auto=compress&cs=tinysrgb&w=800')"></div><div class="body"><h3>Whole-Home Renovations</h3><p>Layouts, systems and finishes, done as one project.</p><span class="cta">Start review</span></div></button>
+      <button class="pcard" data-type="Home Addition" type="button"><div class="img" role="img" aria-label="Two-storey home addition under construction" style="background-image:url('https://images.pexels.com/photos/40496792/pexels-photo-40496792.jpeg?auto=compress&cs=tinysrgb&w=800')"></div><div class="body"><h3>Home Additions</h3><p>More space without leaving the neighbourhood you love.</p><span class="cta">Start review</span></div></button>
+      <button class="pcard" data-type="Main Floor Renovation" type="button"><div class="img" role="img" aria-label="Open-plan living room after renovation" style="background-image:url('https://images.pexels.com/photos/8135496/pexels-photo-8135496.jpeg?auto=compress&cs=tinysrgb&w=800')"></div><div class="body"><h3>Main Floor Renovations</h3><p>Open-concept living, kitchens and flow that works.</p><span class="cta">Start review</span></div></button>
+      <button class="pcard" data-type="Second Storey Addition" type="button"><div class="img" role="img" aria-label="House with scaffolding for a second storey" style="background-image:url('https://images.pexels.com/photos/41419352/pexels-photo-41419352.jpeg?auto=compress&cs=tinysrgb&w=800')"></div><div class="body"><h3>Second Storey Additions</h3><p>Double your living space on the same lot.</p><span class="cta">Start review</span></div></button>
+      <button class="pcard" data-type="Legal Suite" type="button"><div class="img" role="img" aria-label="Finished basement suite" style="background-image:url('https://images.pexels.com/photos/35539075/pexels-photo-35539075.jpeg?auto=compress&cs=tinysrgb&w=800')"></div><div class="body"><h3>Legal Suites</h3><p>Rental income or family space, built to code.</p><span class="cta">Start review</span></div></button>
+      <button class="pcard" data-type="Other Major Project" type="button"><div class="img" role="img" aria-label="New wood-frame house construction" style="background-image:url('https://images.pexels.com/photos/40711693/pexels-photo-40711693.jpeg?auto=compress&cs=tinysrgb&w=800')"></div><div class="body"><h3>Something Else Big?</h3><p>If it's a major project, let's talk it through.</p><span class="cta">Start review</span></div></button>
     </div>
   </div>
 </section>
@@ -212,7 +212,7 @@
   </div>
 </section>
 
-<footer>Cedarline Renovations is a fictional business. Google Ads landing page template by <a href="https://popyakterseo.github.io/">Popy Akter</a>.</footer>
+<footer>Cedarline Renovations is a fictional business. Google Ads landing page template by <a href="https://popyakterseo.github.io/">Popy Akter</a>. Photos from <a href="https://www.pexels.com/">Pexels</a>.</footer>
 
 <div class="callbar"><a class="c1" href="tel:+16045550163">Call Now</a><a class="c2" href="#review">Free Review</a></div>
 
